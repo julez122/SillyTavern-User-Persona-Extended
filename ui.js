@@ -49,9 +49,9 @@ function createExtensionFieldTemplate(
                 <div class="inline-drawer-icon fa-solid fa-circle-chevron-down down persona_extension_toggle" style="cursor: pointer;" data-extension-id="${id}"></div>
             </div>
             <div class="inline-drawer-content" style="display: none;">
-                <label style="display: block; margin-bottom: 5px;">Title:</label>
-                <input type="text" class="text_pole persona_extension_title" data-extension-id="${id}" placeholder="Title" value="${title}" style="margin-bottom: 10px;">
-                <label style="display: block; margin-bottom: 5px;">Description:</label>
+                <label style="display: block; margin-bottom: 5px; font-size: 14px; margin-left: 1px;">Title:</label>
+                <input type="text" class="text_pole persona_extension_title" data-extension-id="${id}" placeholder="Title" value="${title}" style="margin-bottom: 15px;">
+                <label style="display: block; margin-bottom: 5px; font-size: 14px; margin-left: 1px; margin-bottom: 10px !important;">Description:</label>
                 <textarea class="text_pole textarea_compact persona_extension_description" data-extension-id="${id}" placeholder="Description" rows="4">${description}</textarea>
             </div>
         </div>

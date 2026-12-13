@@ -1,28 +1,158 @@
-/* Persona Extensions Styles */
-/* Используем стандартные классы SillyTavern, добавляем только минимальные специфичные стили */
-
 #persona_extensions_container {
   margin-top: 20px;
-  padding-top: 20px;
-  border-top: 1px solid var(--SmartThemeBorderColor);
+  padding: 15px 0px 15px;
+  border-block: 1px solid var(--SmartThemeBorderColor);
 }
 
 #persona_extensions_container h4 {
   margin: 0;
+  color: var(--SmartThemeBodyColor) !important;
 }
 
-/* Стили для заголовка каждого блока описания */
-.persona_extension_title_text {
+#persona_extensions_container .persona_extension_add {
+  width: 15px;
+  height: 15px;
+  min-height: 0px;
+  min-width: 0px;
+  padding: 10px;
+  background: var(
+    --SmartThemeBodyColor15,
+    color-mix(in srgb, var(--SmartThemeBodyColor) 15%, transparent)
+  ) !important;
+  border: none;
+}
+
+#persona_extensions_container .persona_extension_add:hover {
+  box-shadow:
+    0 0 5px var(--SmartThemeBodyColor),
+    0 0 2px var(--SmartThemeBodyColor),
+    0 0 3px var(--SmartThemeBorderColor),
+    0 0 2px var(--SmartThemeBorderColor),
+    0 0 5px var(--SmartThemeBorderColor),
+    0 0 5px var(--SmartThemeBorderColor),
+    0 0 5px var(--SmartThemeBorderColor),
+    0 0 3px var(--SmartThemeBorderColor);
+}
+
+.persona_extensions_fields .persona_extension_title_text {
   flex: 1;
+  min-width: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  font-family: var(
+    --monoFontFamily,
+    "Inconsolata Custom",
+    "Noto Sans Mono",
+    "Courier New",
+    Consolas,
+    monospace
+  );
+  font-size: 16px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
 }
 
-/* Минимальные дополнительные стили для элементов внутри inline-drawer */
 .persona_extensions_fields .inline-drawer {
   margin-bottom: 10px;
 }
 
- 
+.persona_extensions_fields .inline-drawer-header {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 10px;
+  padding-right: 10px;
+  padding-left: 10px;
+  backdrop-filter: brightness(0.8);
+  border-top: 1.5px solid #2e2e2e;
+  border-left: 1.5px solid #3e3e3e;
+  border-right: 1.5px solid var(--grey5020a, rgba(125, 125, 125, 0.2));
+  border-bottom: 1.5px solid #5e5c5c;
+  box-shadow: 1px 1px 0px #323232 inset;
+  border-radius: 7px;
+}
 
-.persona_extensions_fields label {
-  display: block;
+.persona_extensions_fields .inline-drawer-header > .flex-container {
+  display: flex;
+  flex: 1;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  min-width: 0;
+  gap: 7px;
+}
+
+.persona_extensions_fields .inline-drawer-header .checkbox_label,
+.persona_extensions_fields .persona_extension_delete,
+.persona_extensions_fields .persona_extension_toggle {
+  flex: 0 0 auto;
+  margin: 0 !important;
+}
+
+.persona_extensions_fields .inline-drawer-header .checkbox_label {
+  gap: 2px;
+}
+
+.persona_extensions_fields .inline-drawer-header span {
+  font-size: 10px;
+  opacity: 0.75;
+  font-family: var(--mainFontFamily, "Noto Sans", sans-serif);
+  align-self: center;
+}
+
+.persona_extensions_fields .persona_extension_delete {
+  filter: saturate(0.6) !important;
+  border-style: dashed;
+  min-width: 20px;
+  min-height: 20px;
+  height: 22px;
+  width: 22px;
+}
+
+.persona_extensions_fields .persona_extension_delete i {
+  font-size: 11px !important;
+  align-self: center;
+  opacity: 0.7;
+}
+
+.persona_extensions_fields .persona_extension_delete:hover {
+  filter: none !important;
+  color: var(--custom-color-red, rgb(251, 44, 54));
+  border: 1px solid var(--custom-color-red, rgb(251, 44, 54));
+  box-shadow: none !important;
+}
+
+.persona_extension_toggle {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+@media (max-width: 768px) {
+  .persona_extensions_fields .inline-drawer-header span {
+    display: none;
+  }
+
+  .persona_extensions_fields
+    .inline-drawer-content
+    .persona_extension_description {
+    min-height: 45dvh;
+    field-sizing: content;
+    resize: vertical;
+    scrollbar-width: none;
+  }
+}
+
+.persona_extensions_fields .inline-drawer-content {
+  border: 1.5px solid var(--SmartThemeBorderColor);
+  border-radius: 10px;
+  padding: 14px !important;
+  margin-top: 0px;
+  margin-inline: 3px;
+}
+
+.persona_extensions_fields
+  .inline-drawer-content
+  .persona_extension_description {
+  min-height: 200px;
 }
