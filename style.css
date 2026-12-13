@@ -39,14 +39,6 @@
   min-width: 0;
   white-space: normal;
   overflow-wrap: anywhere;
-  font-family: var(
-    --monoFontFamily,
-    "Inconsolata Custom",
-    "Noto Sans Mono",
-    "Courier New",
-    Consolas,
-    monospace
-  );
   font-size: 16px;
   letter-spacing: 0.5px;
   text-transform: uppercase;
@@ -61,7 +53,7 @@
   flex-direction: row;
   flex-wrap: nowrap;
   align-items: center;
-  gap: 10px;
+  gap: 12px;
   padding-right: 10px;
   padding-left: 10px;
   backdrop-filter: brightness(0.8);
@@ -92,6 +84,7 @@
 
 .persona_extensions_fields .inline-drawer-header .checkbox_label {
   gap: 2px;
+  align-self: flex-end;
 }
 
 .persona_extensions_fields .inline-drawer-header span {
@@ -155,4 +148,25 @@
   .inline-drawer-content
   .persona_extension_description {
   min-height: 200px;
+}
+
+#user_persona_extended_settings .checkbox_label {
+  margin-bottom: 5px;
+}
+
+#user_persona_extended_settings .sysHR {
+  margin-bottom: 5px;
+}
+
+#user_persona_extended_settings .text_muted {
+  font-size: 10px;
+  text-align: center;
+}
+
+#user-persona-extended-clear-all-data {
+  width: fit-content !important;
+  gap: 5px;
+  font-size: 12px;
+  align-self: center;
+  margin-bottom: 5px;
 }
