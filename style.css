@@ -40,6 +40,7 @@
   white-space: normal;
   overflow-wrap: anywhere;
   font-size: 16px;
+  font-weight: 300;
   letter-spacing: 0.5px;
   text-transform: uppercase;
 }
@@ -59,10 +60,21 @@
   backdrop-filter: brightness(0.8);
   border-top: 1.5px solid #2e2e2e;
   border-left: 1.5px solid #3e3e3e;
-  border-right: 1.5px solid var(--grey5020a, rgba(125, 125, 125, 0.2));
+  border-right: 2px solid var(--grey5020a, rgba(125, 125, 125, 0.2));
   border-bottom: 1.5px solid #5e5c5c;
   box-shadow: 1px 1px 0px #323232 inset;
   border-radius: 7px;
+}
+
+.persona_extensions_fields .inline-drawer-header:hover,
+.persona_extensions_fields .inline-drawer-header:has(.fa-circle-chevron-up) {
+  filter: brightness(1.15) !important;
+  background-color: rgba(255, 255, 255, 0.08) !important;
+  opacity: 1;
+}
+
+.persona_extensions_fields .inline-drawer-header:hover b, .persona_extensions_fields .inline-drawer-header:has(.fa-circle-chevron-up) b {
+    font-weight: 500;
 }
 
 .persona_extensions_fields .inline-drawer-header > .flex-container {
@@ -138,6 +150,7 @@
 
 .persona_extensions_fields .inline-drawer-content {
   border: 1.5px solid var(--SmartThemeBorderColor);
+  backdrop-filter: brightness(0.85);
   border-radius: 10px;
   padding: 14px !important;
   margin-top: 0px;
